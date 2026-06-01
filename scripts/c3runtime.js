@@ -1668,7 +1668,6 @@ self.C3_ExpressionFuncs = [
 		() => "Lay_Lvl14_PA",
 		() => 1.7,
 		() => "Lay_Lvl14_PA-1",
-		() => 15,
 		() => "Lay_Lvl14_PA-5",
 		() => "Level_14",
 		() => "Lay_Lvl15_PA",
@@ -1772,7 +1771,7 @@ self.C3_ExpressionFuncs = [
 		() => 641.156986,
 		() => 399.514906,
 		() => "Pause Game",
-		() => -2
+		() => -5
 ];
 
 
